@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Character Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Character Counter</h1>
+        <p class="limit-info">200 characters max</p>
+        
+        <textarea id="message" placeholder="Type your message here..." maxlength="200"></textarea>
+        
+        <div class="counter-container">
+            <span id="char-count">0/200 characters</span>
+            <span id="char-remaining">200 remaining</span>
+        </div>
+        
+        <p id="warning-message" class="warning-text hidden">Warning: Character limit reached!</p>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
